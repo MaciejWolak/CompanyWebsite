@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CropCode</title>
+    <link rel="icon" href="img/favicon.png" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+  </head>
+  <body class="flex flex-col min-h-screen">
+    <!-- Navbar -->
+    <nav
+      id="navbar"
+      class="fixed top-0 left-0 right-0 z-50 transition-colors duration-300 p-4 text-white"
+    >
+      <div class="container mx-auto flex flex-row items-center justify-between">
+        <a href="#" class="text-xl font-bold flex items-center">
+          <img
+            id="logo"
+            src="img/logo2t.png"
+            alt="CropCode Logo"
+            class="h-8 mr-2"
+          />
+          <span id="logo-text">CropCode</span>
+        </a>
+        <button id="nav-toggle" class="md:hidden text-white focus:outline-none">
+          <svg
+            class="w-8 h-8"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
+        <div
+          id="nav-menu"
+          class="md:flex md:items-center md:static md:bg-transparent md:text-white md:shadow-none absolute left-0 right-0 top-full bg-white text-black overflow-hidden transition-all duration-300 max-h-0 hidden md:max-h-none md:flex-row flex-col md:ml-auto"
+        >
+          <a
+            href="#about"
+            class="block md:inline-block px-6 py-3 md:py-0 border-b border-gray-200 md:border-none hover:bg-gray-100 md:hover:bg-transparent text-black md:text-white"
+            >O nas</a
+          >
+          <a
+            href="#services"
+            class="block md:inline-block px-6 py-3 md:py-0 border-b border-gray-200 md:border-none hover:bg-gray-100 md:hover:bg-transparent text-black md:text-white"
+            >Usługi</a
+          >
+          <a
+            href="#benefits"
+            class="block md:inline-block px-6 py-3 md:py-0 border-b border-gray-200 md:border-none hover:bg-gray-100 md:hover:bg-transparent text-black md:text-white"
+            >Korzyści</a
+          >
+          <a
+            href="#contact"
+            class="block md:inline-block px-6 py-3 md:py-0 hover:bg-gray-100 md:hover:bg-transparent text-black md:text-white"
+            >Kontakt</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- Content -->
+    <main class="flex-grow pt-16">
+      <!-- Hero Section -->
+      <section id="hero" class="bg-[#126173] text-white text-center py-20">
+        <div class="container mx-auto px-4">
+          <h1 class="text-5xl font-bold mb-4">
+            Strategia sukcesu gospodarstw rolnych
+          </h1>
+          <p class="text-xl mb-8 text-[#ECF2D8]">
+            Wyróżnij się na rynku, zwiększ sprzedaż i zbuduj trwłe relacje z
+            klientami.
+          </p>
+          <a
+            href="#contact"
+            class="bg-[#4E9DA6] hover:bg-opacity-80 text-white font-bold py-2 px-4 rounded"
+            >Skontaktuj się z nami</a
+          >
+        </div>
+      </section>
+      <!-- About Section -->
+      <section id="about" class="py-16">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+          <div class="md:w-1/2 md:pr-8 w-full mb-8 md:mb-0">
+            <h2 class="text-3xl font-bold mb-4">O nas</h2>
+            <p class="mb-4">
+              CropCode wspiera rolników w budowaniu rozpoznawalnych,
+              konkurencyjnych marek. Pomagamy gospodarstwom lokalnym,
+              ekologicznym i agroturystycznym wyróżnić się na rynku, zwiększyć
+              sprzedaż i przyciągnąć lojalnych klientów.
+            </p>
+            <p class="mb-4">
+              Wierzymy, że każde gospodarstwo ma swoją historię, wartości i
+              potencjał, który można pokazać światu. Pomagamy rolnikom wyróżnić
+              się na rynku, zwiększyć sprzedaż i zbudować trwałe relacje z
+              klientami – nie przez przypadek, ale dzięki przemyślanej
+              strategii.
+            </p>
+          </div>
+          <div class="md:w-1/2 w-full">
+            <img
+              src="img/rolnik 3.png"
+              alt="O nas"
+              class="rounded shadow-lg max-h-72 mx-auto object-cover"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section id="services" class="bg-gray-100 py-16">
+        <div class="container mx-auto px-4">
+          <h2 class="text-3xl font-bold mb-8 text-center">Usługi</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded shadow text-center transition duration-200 border-2 border-transparent hover:shadow-lg hover:border-[#4E9DA6] group">
+              <img src="font/star_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="Gwiazdka" class="h-10 w-10 mx-auto mb-4" />
+              <h3 class="text-xl font-semibold mb-4">Audyt wizerunkowy gospodarstwa</h3>
+              <ul class="list-disc list-inside mb-4 text-left mx-auto max-w-xs">
+                <li>Ocena tożsamości marki, estetyki, komunikacji i oferty</li>
+                <li>Analiza konkurencji i grupy docelowej</li>
+                <li>Rekomendacje działań rozwojowych</li>
+              </ul>
+            </div>
+            <div class="bg-white p-6 rounded shadow text-center transition duration-200 border-2 border-transparent hover:shadow-lg hover:border-[#4E9DA6] group">
+              <img src="font/strategy_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="Strategia" class="h-10 w-10 mx-auto mb-4" />
+              <h3 class="text-xl font-semibold mb-4">Strategia marki i komunikacji</h3>
+              <ul class="list-disc list-inside mb-4 text-left mx-auto max-w-xs">
+                <li>Określenie misji, wartości i wyróżników gospodarstwa</li>
+                <li>Tworzenie spójnego przekazu i stylu wizualnego</li>
+                <li>Dobór kanałów komunikacji (offline i online)</li>
+              </ul>
+            </div>
+            <div class="bg-white p-6 rounded shadow text-center transition duration-200 border-2 border-transparent hover:shadow-lg hover:border-[#4E9DA6] group">
+              <img src="font/photo_frame_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="Identyfikacja wizualna" class="h-10 w-10 mx-auto mb-4" />
+              <h3 class="text-xl font-semibold mb-4">Identyfikacja wizualna</h3>
+              <ul class="list-disc list-inside mb-4 text-left mx-auto max-w-xs">
+                <li>Projekt logo, kolorystyki, fontów</li>
+                <li>Layout strony internetowej i materiałów promocyjnych</li>
+                <li>Szablony grafik do social mediów</li>
+              </ul>
+            </div>
+            <div class="bg-white p-6 rounded shadow text-center transition duration-200 border-2 border-transparent hover:shadow-lg hover:border-[#4E9DA6] group">
+              <img src="font/bar_chart_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="Plan marketingowy i sprzedażowy" class="h-10 w-10 mx-auto mb-4" />
+              <h3 class="text-xl font-semibold mb-4">Plan marketingowy i sprzedażowy</h3>
+              <ul class="list-disc list-inside mb-4 text-left mx-auto max-w-xs">
+                <li>Działania promocyjne dopasowane do sezonu i oferty</li>
+                <li>Wsparcie w sprzedaży bezpośredniej i online</li>
+                <li>Pomoc w budowaniu relacji z klientami</li>
+              </ul>
+            </div>
+            <div class="bg-white p-6 rounded shadow text-center transition duration-200 border-2 border-transparent hover:shadow-lg hover:border-[#4E9DA6] group">
+              <img src="font/school_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="Szkolenia i konsultacje" class="h-10 w-10 mx-auto mb-4" />
+              <h3 class="text-xl font-semibold mb-4">Szkolenia i konsultacje</h3>
+              <ul class="list-disc list-inside mb-4 text-left mx-auto max-w-xs">
+                <li>Warsztaty z komunikacji, promocji i obsługi klienta</li>
+                <li>Indywidualne doradztwo dla właścicieli i zespołu</li>
+                <li>Materiały edukacyjne i checklisty</li>
+              </ul>
+            </div>
+            <div class="bg-white p-6 rounded shadow text-center transition duration-200 border-2 border-transparent hover:shadow-lg hover:border-[#4E9DA6] group">
+              <img src="font/computer_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="Strona internetowa i social media" class="h-10 w-10 mx-auto mb-4" />
+              <h3 class="text-xl font-semibold mb-4">Strona internetowa i social media</h3>
+              <ul class="list-disc list-inside mb-4 text-left mx-auto max-w-xs">
+                <li>Projekt strony dopasowanej do charakteru gospodarstwa</li>
+                <li>Prowadzenie profili na Facebooku i Instagramie</li>
+                <li>Szablony postów i grafik do publikacji</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Benefits Section -->
+      <section id="benefits" class="bg-gray-100 py-16">
+        <div class="container mx-auto px-4">
+          <h2 class="text-3xl font-bold mb-8 text-center">Korzyści</h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded shadow text-center transition duration-200 border-2 border-transparent hover:shadow-lg hover:border-[#4E9DA6]">
+              <div class="flex justify-center mb-4">
+                <!-- Ikona 1: gwiazdka -->
+                <img src="font/star_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="Gwiazdka" class="h-10 w-10 mx-auto mb-4" />
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"
+                  />
+                </svg>
+              </div>
+              <h3 class="text-xl font-semibold mb-4">Wyróżnienie na rynku</h3>
+              <p>
+                Pomagamy stworzyć unikalną markę, która przyciąga uwagę i buduje
+                lojalność klientów.
+              </p>
+            </div>
+            <div class="bg-white p-6 rounded shadow text-center transition duration-200 border-2 border-transparent hover:shadow-lg hover:border-[#4E9DA6]">
+              <div class="flex justify-center mb-4">
+                <!-- Ikona 2: graf wzrostu -->
+                <img src="font/chart_data_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="Graf wzrostu" class="h-10 w-10 mx-auto mb-4" />
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M3 17v2h18v-2M7 14l3-3 4 4 5-5"
+                  />
+                </svg>
+              </div>
+              <h3 class="text-xl font-semibold mb-4">Zwiększona sprzedaż</h3>
+              <p>
+                Skuteczne strategie marketingowe przekładają się na wyższą
+                sprzedaż i większe zyski.
+              </p>
+            </div>
+            <div class="bg-white p-6 rounded shadow text-center transition duration-200 border-2 border-transparent hover:shadow-lg hover:border-[#4E9DA6]">
+              <div class="flex justify-center mb-4">
+                <!-- Ikona 3: serce z pliku SVG -->
+                <img src="font/favorite_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="Serce" class="h-10 w-10 mx-auto mb-4" />
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M4.318 6.318a4.5 4.5 0 016.364 0L12 7.636l1.318-1.318a4.5 4.5 0 116.364 6.364L12 21.682l-7.682-7.682a4.5 4.5 0 010-6.364z"
+                  />
+                </svg>
+              </div>
+              <h3 class="text-xl font-semibold mb-4">Trwałe relacje</h3>
+              <p>
+                Budujemy silne więzi z klientami, które prowadzą do
+                długoterminowej współpracy.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials Section -->
+      <section id="testimonials" class="bg-gray-100 py-16">
+        <div class="container mx-auto px-4">
+          <h2 class="text-3xl font-bold mb-8 text-center">Opinie klientów</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white p-6 rounded shadow transition duration-200 border-2 border-transparent hover:shadow-lg hover:border-[#4E9DA6]">
+              <p class="italic mb-4">
+                "Współpraca z CropCode to strzał w dziesiątkę! Ich podejście do
+                marketingu i strategii pomogło nam dotrzeć do nowych klientów i
+                zwiększyć sprzedaż o 50%."
+              </p>
+              <p class="font-bold text-right">
+                - Jan Kowalski, Gospodarstwo Eko
+              </p>
+            </div>
+            <div class="bg-white p-6 rounded shadow transition duration-200 border-2 border-transparent hover:shadow-lg hover:border-[#4E9DA6]">
+              <p class="italic mb-4">
+                "Dzięki CropCode nasza marka stała się rozpoznawalna w regionie.
+                Profesjonalizm i zaangażowanie na najwyższym poziomie. Polecam!"
+              </p>
+              <p class="font-bold text-right">
+                - Anna Nowak, Agroturystyka "Zielone Wzgórza"
+              </p>
+            </div>
+            <div class="bg-white p-6 rounded shadow transition duration-200 border-2 border-transparent hover:shadow-lg hover:border-[#4E9DA6]">
+              <p class="italic mb-4">
+                "CropCode pomogło nam uporządkować komunikację i zbudować
+                profesjonalny wizerunek. Efekty przerosły nasze oczekiwania!"
+              </p>
+              <p class="font-bold text-right">
+                - Marek Zieliński, Farma Zielona Dolina
+              </p>
+            </div>
+            <div class="bg-white p-6 rounded shadow transition duration-200 border-2 border-transparent hover:shadow-lg hover:border-[#4E9DA6]">
+              <p class="italic mb-4">
+                "Dzięki wsparciu CropCode nasza agroturystyka zyskała nowych
+                gości i stała się bardziej widoczna w internecie. Polecam
+                każdemu!"
+              </p>
+              <p class="font-bold text-right">
+                - Katarzyna Wiśniewska, Agroturystyka Pod Lasem
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="py-16 bg-gray-200">
+        <div class="container mx-auto px-4">
+          <h2 class="text-3xl font-bold mb-8 text-center">Kontakt</h2>
+          <div class="flex flex-wrap -mx-4">
+            <div class="w-full md:w-1/2 px-4 mb-8 md:mb-0">
+              <div class="bg-white p-8 rounded shadow h-full">
+                <h3 class="text-2xl font-bold mb-4">Dlaczego warto?</h3>
+                <p class="mb-4">
+                  Skontaktuj się z nami, aby dowiedzieć się, jak możemy pomóc
+                  Twojemu gospodarstwu rosnąć. Oferujemy:
+                </p>
+                <ul class="list-disc list-inside">
+                  <li class="mb-2">
+                    Indywidualne podejście do każdego klienta
+                  </li>
+                  <li class="mb-2">
+                    Strategie oparte na danych i doświadczeniu
+                  </li>
+                  <li class="mb-2">Zwiększenie widoczności Twojej marki</li>
+                  <li class="mb-2">Wzrost sprzedaży i lojalności klientów</li>
+                </ul>
+                <p class="mt-4">
+                  Nie czekaj, zrób pierwszy krok w stronę sukcesu już dziś!
+                </p>
+              </div>
+            </div>
+            <div class="w-full md:w-1/2 px-4">
+              <form class="bg-white p-8 rounded shadow">
+                <div class="mb-4">
+                  <label class="block text-gray-700 mb-2" for="name"
+                    >Imię i nazwisko</label
+                  >
+                  <input
+                    class="w-full p-2 border border-gray-300 rounded"
+                    type="text"
+                    id="name"
+                    name="name"
+                    required
+                  />
+                </div>
+                <div class="mb-4">
+                  <label class="block text-gray-700 mb-2" for="email"
+                    >Email</label
+                  >
+                  <input
+                    class="w-full p-2 border border-gray-300 rounded"
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                  />
+                </div>
+                <div class="mb-4">
+                  <label class="block text-gray-700 mb-2" for="phone"
+                    >Telefon (opcjonalnie)</label
+                  >
+                  <input
+                    class="w-full p-2 border border-gray-300 rounded"
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    pattern="[0-9\s\-\+]{7,15}"
+                    placeholder="np. 123 456 789"
+                  />
+                </div>
+                <div class="mb-4">
+                  <label class="block text-gray-700 mb-2" for="message"
+                    >Wiadomość</label
+                  >
+                  <textarea
+                    class="w-full p-2 border border-gray-300 rounded"
+                    id="message"
+                    name="message"
+                    rows="5"
+                    required
+                  ></textarea>
+                </div>
+                <div class="text-center">
+                  <button
+                    class="bg-[#4E9DA6] hover:bg-opacity-80 text-white font-bold py-2 px-4 rounded"
+                    type="submit"
+                  >
+                    Wyślij
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#126173] text-white py-6">
+      <div class="container mx-auto px-4 flex justify-between items-center">
+        <div class="flex items-center">
+          <img src="img/logo2t.png" alt="CropCode Logo" class="h-8 mr-3" />
+          <div>
+            <p class="font-bold">CropCode</p>
+            <p class="text-sm text-gray-400">
+              &copy; 2025. Wszystkie prawa zastrzeżone.
+            </p>
+          </div>
+        </div>
+        <div class="text-right">
+          <p>
+            <strong>Email:</strong>
+            <a href="mailto:kontakt@cropcode.pl" class="hover:underline"
+              >kontakt@cropcode.pl</a
+            >
+          </p>
+          <p>
+            <strong>Telefon:</strong>
+            <a href="tel:+48123456789" class="hover:underline"
+              >+48 123 456 789</a
+            >
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const navbar = document.getElementById("navbar");
+      const logo = document.getElementById("logo");
+      const navMenu = document.getElementById("nav-menu");
+      const navLinks = navMenu.querySelectorAll("a");
+      const logoText = document.getElementById("logo-text");
+      const initialLogoSrc = "img/logo2t.png";
+      const scrolledLogoSrc = "img/logo2b.png";
+      const initialBg = "#126173";
+      const scrolledBg = "#fff";
+      const hamburgerIcon = document.querySelector("#nav-toggle svg");
+
+      function setInitialNavbar() {
+        navbar.style.backgroundColor = initialBg;
+        navbar.classList.remove("bg-white", "shadow-md", "text-gray-800");
+        navbar.classList.add("text-white");
+        logo.src = initialLogoSrc;
+        logoText.classList.remove("text-gray-800");
+        logoText.classList.add("text-white");
+        navLinks.forEach((link) => {
+          link.classList.remove("text-gray-800", "text-black", "md:text-black");
+          link.classList.add("text-white", "md:text-white");
+        });
+        hamburgerIcon.classList.remove("text-black");
+        hamburgerIcon.classList.add("text-white");
+      }
+
+      function setScrolledNavbar() {
+        navbar.style.backgroundColor = scrolledBg;
+        navbar.classList.add("bg-white", "shadow-md", "text-gray-800");
+        navbar.classList.remove("text-white");
+        logo.src = scrolledLogoSrc;
+        logoText.classList.remove("text-white");
+        logoText.classList.add("text-gray-800");
+        navLinks.forEach((link) => {
+          link.classList.remove("text-white", "md:text-white");
+          link.classList.add("text-black", "md:text-black");
+        });
+        hamburgerIcon.classList.remove("text-white");
+        hamburgerIcon.classList.add("text-black");
+      }
+
+      window.addEventListener("scroll", function () {
+        if (window.scrollY > 50) {
+          setScrolledNavbar();
+        } else {
+          setInitialNavbar();
+        }
+      });
+
+      // Hamburger menu toggle
+      const navToggle = document.getElementById("nav-toggle");
+      navToggle.addEventListener("click", function () {
+        if (navMenu.classList.contains("max-h-0")) {
+          navMenu.classList.remove("max-h-0", "hidden");
+          navMenu.classList.add("max-h-96");
+          navLinks.forEach((link) => {
+            link.classList.remove("text-white", "md:text-white");
+            link.classList.add("text-black", "md:text-black");
+          });
+        } else {
+          navMenu.classList.remove("max-h-96");
+          navMenu.classList.add("max-h-0", "hidden");
+          // Przywróć kolor linków zgodnie z aktualnym stanem navbara
+          if (window.scrollY > 50) {
+            setScrolledNavbar();
+          } else {
+            setInitialNavbar();
+          }
+        }
+      });
+
+      // Zamknij hamburger menu po kliknięciu w link na małym ekranie
+      navLinks.forEach((link) => {
+        link.addEventListener("click", function () {
+          if (
+            window.innerWidth < 768 &&
+            navMenu.classList.contains("max-h-96")
+          ) {
+            navMenu.classList.remove("max-h-96");
+            navMenu.classList.add("max-h-0", "hidden");
+            // Przywróć kolor linków zgodnie z aktualnym stanem navbara
+            if (window.scrollY > 50) {
+              setScrolledNavbar();
+            } else {
+              setInitialNavbar();
+            }
+          }
+        });
+      });
+
+      // Ustaw stan początkowy po załadowaniu strony
+      document.addEventListener("DOMContentLoaded", setInitialNavbar);
+    </script>
+  </body>
+</html>
